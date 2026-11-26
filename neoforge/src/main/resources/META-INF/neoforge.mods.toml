@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+#issueTrackerURL = ""
+license = "Insert License Here"
+
+[[mods]]
+modId = "more_fix"
+version = "${version}"
+displayName = "More Fix"
+authors = "Me!"
+description = '''
+This is an example description! Tell everyone what your mod is about!
+'''
+#logoFile = ""
+
+[[dependencies.more_fix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.1.2,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.more_fix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.1.2,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.more_fix]]
+modId = "architectury"
+type = "required"
+versionRange = "[20.1.16,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "more_fix.mixins.json"
