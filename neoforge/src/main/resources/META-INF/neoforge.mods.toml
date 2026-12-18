@@ -1,15 +1,15 @@
 modLoader = "javafml"
 loaderVersion = "[1,)"
 #issueTrackerURL = ""
-license = "Insert License Here"
+license = "MIT"
 
 [[mods]]
 modId = "more_fix"
 version = "${version}"
 displayName = "More Fix"
-authors = "Me!"
+authors = "Shotadft"
 description = '''
-This is an example description! Tell everyone what your mod is about!
+I'll fix the bug that Mojang just won't fix
 '''
 #logoFile = ""
 
@@ -30,7 +30,7 @@ side = "BOTH"
 [[dependencies.more_fix]]
 modId = "architectury"
 type = "required"
-versionRange = "[20.1.16,)"
+versionRange = "[20.2.19,)"
 ordering = "AFTER"
 side = "BOTH"
 
