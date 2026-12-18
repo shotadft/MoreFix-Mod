@@ -22,6 +22,7 @@
 *.[tT][iI][fF][fF]          binary
 *.[wW][eE][bB][pP]          binary
 *.[sS][vV][gG][zZ]          binary
+*.[nN][bB][tT]              binary
 
 ##########################################################################
 # behavior for execution and library files

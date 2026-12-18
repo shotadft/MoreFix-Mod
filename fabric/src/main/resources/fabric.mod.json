@@ -3,15 +3,14 @@
   "id": "more_fix",
   "version": "${version}",
   "name": "More Fix",
-  "description": "This is an example description! Tell everyone what your mod is about!",
+  "description": "I'll fix the bug that Mojang just won't fix",
   "authors": [
-    "Me!"
+    "Shotadft"
   ],
   "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
+    "sources": "https://github.com/shotadft/MoreFix-Mod"
   },
-  "license": "CC0-1.0",
+  "license": "MIT",
   "icon": "assets/more_fix/icon.png",
   "environment": "*",
   "entrypoints": {
@@ -27,12 +26,9 @@
   ],
   "depends": {
     "fabricloader": ">=0.20.1",
-    "minecraft": "~26.1.2",
+    "minecraft": "~26.4",
     "java": ">=25",
-    "architectury": ">=20.1.16",
+    "architectury": ">=23.2.3",
     "fabric-api": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
   }
 }
