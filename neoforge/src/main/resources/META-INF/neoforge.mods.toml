@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "[1,)"
-#issueTrackerURL = ""
-license = "MIT"
+issueTrackerURL = "https://github.com/shotadft/MoreFix-Mod/issues"
+license = "MIT License"
 
 [[mods]]
 modId = "more_fix"
@@ -11,7 +11,7 @@ authors = "Shotadft"
 description = '''
 I'll fix the bug that Mojang just won't fix
 '''
-#logoFile = ""
+iconFile = "assets/more_fix/icon.png"
 
 [[dependencies.more_fix]]
 modId = "neoforge"

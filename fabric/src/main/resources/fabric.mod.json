@@ -8,7 +8,16 @@
     "Shotadft"
   ],
   "contact": {
-    "sources": "https://github.com/shotadft/MoreFix-Mod"
+    "sources": "https://github.com/shotadft/MoreFix-Mod",
+    "issues": "https://github.com/shotadft/MoreFix-Mod/issues"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.modrinth": "https://modrinth.com/project/l6CNiEXc"
+      },
+      "update_checker": true
+    }
   },
   "license": "MIT",
   "icon": "assets/more_fix/icon.png",
